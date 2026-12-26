@@ -1,6 +1,8 @@
 # Snap32 • Kullanım kılavuzu
 
 [English](../README.md) · [Montaj](../mechanical/R69_Montaj.html) · [Telefon demosu](../firmware/demo.html)
+[İnteraktif tanıtım · TR / EN](../Snap32.html) dosyasını indirip tarayıcıda aç. Galeri, 3D montaj ve Türkçe telefon demosu dosyaya gömülüdür.
+
 
 ![Snap32](../assets/angle.webp)
 

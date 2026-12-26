@@ -1,6 +1,9 @@
 # Snap32
 
 **A pocket camera with one shutter button, a printed enclosure and an optional phone interface.**
+ 
+**[Download the interactive showcase · TR / EN](https://github.com/omerfarukkocaoglu/Snap32/raw/refs/heads/main/Snap32.html)** · Save as Snap32.html and open in a modern browser for an offline gallery, exploded 3D assembly and simulated Turkish phone UI.
+
 
 [Türkçe](docs/TR.md) · [Firmware](firmware/README.md) · [Electronics](hardware/README.md) · [CAD & printing](mechanical/README.md) · [Test plan](docs/checks.md)
 
