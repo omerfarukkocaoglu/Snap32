@@ -2,7 +2,9 @@
 
 **A pocket camera with one shutter button, a printed enclosure and an optional phone interface.**
  
-**[Download the interactive showcase · TR / EN](https://github.com/omerfarukkocaoglu/Snap32/raw/refs/heads/main/Snap32.html)** · Save as Snap32.html and open in a modern browser for an offline gallery, exploded 3D assembly and simulated Turkish phone UI.
+**[Open Snap32 · Türkçe / English](https://omerfarukkocaoglu.github.io/Snap32/Snap32.html)**
+
+Explore the interactive 3D assembly, photo gallery and simulated phone interface in your browser. [Download the complete ZIP](https://github.com/omerfarukkocaoglu/Snap32/archive/refs/heads/main.zip) and open Snap32.html for offline use.
 
 
 [Türkçe](docs/TR.md) · [Firmware](firmware/README.md) · [Electronics](hardware/README.md) · [CAD & printing](mechanical/README.md) · [Test plan](docs/checks.md)
@@ -33,7 +35,7 @@ The scheduler waits after each preview. Rendering time adds to that interval. Th
 
 ## Try it
 
-1. Download the repository and open [firmware/demo.html](firmware/demo.html) locally. The interactive phone interface uses simulated data. It cannot change a real camera.
+1. Open [firmware/demo.html](https://omerfarukkocaoglu.github.io/Snap32/firmware/demo.html) in your browser. The interactive phone interface uses simulated data. It cannot change a real camera.
 2. Check the [parts and pin assignments](hardware/README.md). Start with a test plate before printing a full set.
 3. [Build with your own credentials](firmware/README.md). Start on Medium and follow the [bench checklist](docs/checks.md).
 
