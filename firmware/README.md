@@ -1,4 +1,6 @@
-# Build Snap32 Preview
+# Build Snap32 Preview · Experimental
+
+This sketch builds the MobilKamera 4.1-based preview. The [4.5 Lite prototype](../README.md#which-version-is-this) runs a separate build. Keep a working Lite installation in place unless you have a tested recovery path.
 
 Target AI Thinker ESP32-CAM with PSRAM and Arduino-ESP32 2.0.17. The original sketch directory name keeps Arduino tooling compatible. Run from this folder with Python 3 and Arduino CLI installed.
 

@@ -1,5 +1,13 @@
 # Verification record
 
+## 4.5 Lite · Stable on the reference unit
+
+Maker-reported use without microSD on the assembled camera. Still capture, viewing a captured frame on the LCD, and opening the local web interface worked. The maker reported no current issues. These observations do not establish a repeatable stress test, power figures or SD compatibility.
+
+## Preview · Experimental
+
+[Build and host test log](https://github.com/omerfarukkocaoglu/Snap32/actions/runs/51932043471). No physical results from Lite carry over to Preview.
+
 Host checks passed for gesture boundaries, timer wraparound, mock SD/film recovery, simulated OTA errors, settings recovery and workload selection. JavaScript syntax was checked with Node. These checks do not exercise the physical board.
 
 ## Before tagging a release

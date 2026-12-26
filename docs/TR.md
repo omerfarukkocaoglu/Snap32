@@ -11,6 +11,15 @@
 
 Snap32’yi telefon olmadan kullanabilirsin. Kadrajı arka ekranda görür, üstteki tek tuşla çekim yaparsın. Telefon arayüzünü kullanacağın zaman Wi-Fi’yi açarsın. HTML dosyalarını indirdikten sonra tarayıcıda aç.
 
+## Hangi sürümü kullanıyorum?
+
+| Sürüm | Durum | Erişim |
+|---|---|---|
+| **Snap32 4.5 Lite · Kararlı** | Fotoğraflardaki prototipte microSD olmadan çekim, LCD’de fotoğraf görüntüleme ve yerel Wi-Fi erişimi çalıştı. | Yalnızca prototipte. Bu sürümün kaynak kodu ve kurulum dosyası yayımlanmadı. |
+| **Snap32 Preview · Deneysel** | [Bilgisayar testleri ve ESP32 derlemesi geçti](https://github.com/omerfarukkocaoglu/Snap32/actions/runs/51932043471). Yeni LCD sürücüsü ve üç yük profili cihazda henüz denenmedi. | [Kaynak kodu ve derleme kılavuzu](../firmware/README.md) |
+
+Depodaki ZIP ve telefon demosu Preview sürümüne ait. Aşağıdaki tuş süreleri de Preview için geçerli.
+
 ## İlk çekim
 
 Prototip şu ana kadar microSD olmadan kullanıldı. Kartla kayıt, oynatma ve kurtarma fiziksel cihazda henüz denenmedi. Kartı deneyeceksen cihaz kapalıyken tak. Açılışta tuşu bırak. Ekran uyuyorsa önce bir kez basıp uyandır. Normal dijital çekimde tuş hareketleri şöyle çalışır.

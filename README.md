@@ -13,7 +13,14 @@ Explore the interactive 3D assembly, photo gallery and simulated phone interface
 
 Compose on the rear LCD, take a photo and review it without a phone. Turn on the camera’s own Wi-Fi network when you want a larger screen. Snap32 pairs an AI Thinker ESP32-CAM with a 240 × 240 display and a single removable 18650 cell.
 
-**Status** · The photos document the working prototype. The source here is a new preview based on MobilKamera 4.1. The display driver and load selector still need a board test. The assembled camera in the photographs predates these changes.
+## Which version is this?
+
+| Version | Evidence | Availability |
+|---|---|---|
+| **Snap32 4.5 Lite · Stable** | The maker uses this build on the photographed camera. Capture, LCD review and local Wi-Fi access have worked without a microSD card. | Prototype only. No public source or flashable image for this build. |
+| **Snap32 Preview · Experimental** | [Host tests and ESP32 compilation passed](https://github.com/omerfarukkocaoglu/Snap32/actions/runs/51932043471). The new LCD driver and three workload profiles still need physical testing. | [Source and build instructions](firmware/README.md) based on MobilKamera 4.1. |
+
+The repository ZIP and phone demo correspond to **Preview**. Building this source will not reproduce 4.5 Lite. The working unit stays on Lite. See the [test record](docs/checks.md).
 
 | Front | Rear |
 |---|---|
@@ -21,7 +28,7 @@ Compose on the rear LCD, take a photo and review it without a phone. Turn on the
 
 **Storage status** · The prototype has been used without a microSD card. The slot and firmware support are present. On-device saving, playback and recovery from card are unverified. No capacity has been validated.
 
-## Pick a viewfinder workload
+## Preview · Pick a viewfinder workload
 
 Hold the shutter for two seconds and release. Tap once to highlight **Yuk**. Hold for two seconds and release to cycle. Triple-tap to return to shooting. Your choice is saved on the camera.
 
