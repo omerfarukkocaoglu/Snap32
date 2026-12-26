@@ -1,0 +1,26 @@
+﻿R6.9   /   ESP32-CAM ve ST7789   /   Bambu Lab A1
+
+Hangi dosyayı açacağım?
+ZIP’i tamamen çıkar. İlk baskı için 00_Basla içindeki R69_Once dosyasının PLA veya PETG sürümünü seç. İkisini birden basma. Kendi filamentinle küçük prova, iki tutucu seçeneği, yeni ESP tutucu ve ekran kapağı aynı tablaya gelir. Tabla yerleşimini değiştirme. 02_Tabla görseline göre kısa ayaklı 07 altta solda, uzun ayaklı 07B altta sağda. Tabladan ayırmadan işaretle. Gerçek 07 toplam 3,0 mm, 07B 3,4 mm.
+İki prova başarılıysa 00_Basla içindeki R69_Sonra_Govde dosyasını bas. 00 kesiti yalnız prova içindir. İlk tabladaki 02, 06 ve uygun tek LCD köprüsünü tekrar kullan. 03, 04 ve 05 parçaları R6.6 ile aynı kaldı. Eski 06 ile yeni 01 gövdeyi eşleştirme. R6.8 ekran kapağını zaten bastıysan 02 aynı kaldı. Pil, kablo ve elektronik ölçüleri doğrulanmadan 08_Tam_Set baskısı önerilmez.
+
+1    microSD ve kamera tutucusu
+Pili ve USB’yi ayır. 00 prova kesitini kapalı ön yüzü aşağıda olacak şekilde yerleştir. ESP32-CAM'in lensi yuvarlak deliğe, metal microSD yuvası üst açıklığa gelsin. Kartın alt kısmının dışarıda kalması normal. Kısa ve doğrudan lehimler için tasarlandı. Uzun pinler sığmaz. İki lehim sırasını 06’nın dış kenar ayaklarından uzak tut. Özellikle IO13 üstünde kabloyu katlama. Kabloları bükmeden, gerçek lehim ve yalıtımla dene.
+06’nın iki ayağı kartın dar kenar şeritlerine bakar. Önce vidasız oturt. İki ucu aynı anda direklere değmeli. Ayaklar lehime veya kabloya değiyorsa dur. Gerekirse iki M2 × 6 ile elle ve hafifçe dene. Kart düz kalmalı. microSD kartı çıplak soketteki yönüyle dene. Zorlamadan takıp çıkaramıyorsan ana gövdeyi basma. 00 vidasını sökerek 06’yı son montajda tekrar kullan.
+
+2    Ekran kalınlığını ölçmeden köprü seçimi
+02 kapağın içi sana baksın. Anahtar penceresi solda olur. LCD’nin yedi bağlantısı yukarı, camı pencereye baksın. Alt iki pim deliklere girmeli, dört köşesi desteklere düz oturmalı. Önce 07’yi dene. Dört çıkıntı kartın arkasına, düz yüz vida başlarına bakar. Vidasız durumda iki uç direklere oturuyorsa ve LCD belirgin oynamıyorsa 07 kullan.
+Yalnızca boşluk belirginse 07B’yi vidasız dene. Uçlar havada kalıyorsa veya kart esniyorsa kesinlikle vidalarla çekme. İkisi de uymuyorsa montajı durdur. Küçük montaj payını vidayla yok etmeye çalışma. Zorlamadan oturan köprüyü iki iç vida ile sabitle. LCD’ye lehimli düz pin sırası yerine kısa, alçak bağlantı gerekir. Gözle görülen baskı, camda renk değişimi veya karta yük varsa dur.
+
+3    Ana gövdede montaj sırası
+• 04 deklanşör başlığını düğme takılmadan önce içten yerleştir. Geniş omzu içeride kalsın. 12 × 12 mm butonu arkasına indir. Dört ayağı desteğin yan boşluklarına gelsin. Düğmenin serbestçe basılıp geri gelmesini kontrol et.
+• Şarj modülü modeli 23,6 × 18 mm TP4056 Boost içindir. Farklı bir TP4057 veya başka kart bu kontrolün dışında. USB-C ucunu önce pencereye yönelt. Pil tarafındaki kenarı yaklaşık 2–3 mm kaldır, kartı yaklaşık 2 mm pencereye doğru kaydır ve sonra düz yatır. Köprüyü takmadan portu kabloyla enerjisiz dene. 05’i iki vidayla tak.
+• ESP32-CAM ve 06’yı provadaki gibi tak. IC120 anahtarı 02’ye dıştan yerleştir. Ekranla köprüsünü tak. Kabloları vida üstünden ve iki köprü arasındaki dar bölgeden geçirme. Kapağı bastırmadan indir. Kapanmıyorsa kabloları ve anahtar lehimlerini incele. Dört dış vidayı çapraz sırayla sık.
+• Boş pil yatağını ortala, iki uçtaki kabloları yan ceplere al. 03 kapak iki raya alttan girer. Pil kapağının orta vidası isteğe bağlı. Pil en son yerleştirilir.
+
+Vidalar ve baskı
+Düz tabanlı baş Ø3,9 × 1,5 mm, baş altı uzunluk 6 mm. On M2 × 6 kullanılır. Pil emniyetiyle toplam on bir. Ø1,92 mm pilotlar dişsizdir. Makine vidası için diş açma gerekebilir. Aşırı dirençte dur, 8 mm vida kullanma.
+3MF dosyasını proje olarak aç. A1, 0,4 mm nozul, 0,20 mm katman, %100 ölçek, dört duvar, %20 gyroid ve tek filament. Plaka ile makara seçimini doğrula. Üst duvarlı parçalarda otomatik destek açık. Dilimlemede microSD, düğme, USB-C, iki LCD pimi ve tutucu ayaklarını incele. Soğuduktan sonra desteği küçük parçalar halinde, ayaklara kaldıraç uygulamadan çıkar.
+
+İsteğe bağlı alternatifler
+01_A1 ve 07_1p2mm içindeki dört parçalı projeler 01, 02, 06 ve seçilmiş LCD köprüsüdür. 16 standart 1,6 mm PCB, 12 ise 1,2 mm PCB varsayımıdır. 02_Prova yalnız 00 ve 06 içindir. 06_Tekil dosyaları tek parça değişimlerinde kullanılır. 08_Tam_Set sıfırdan yedi parçalık baskıdır. Bu alternatifleri 00_Basla ile birlikte tekrar basma. 3B görünümler 07 köprüsünü gösterir. Yazılım değişikliği içermez.

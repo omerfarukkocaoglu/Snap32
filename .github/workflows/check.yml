@@ -1,0 +1,22 @@
+name: Snap32 checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: firmware
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash test.sh
+      - run: python3 embed.py && node --check app.js && node --check demo.js
+      - uses: arduino/setup-arduino-cli@v2
+      - name: Build AI Thinker with disposable credentials
+        run: |
+          url=https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli core update-index --additional-urls "$url"
+          arduino-cli core install esp32:esp32@2.0.17 --additional-urls "$url"
+          python3 configure.py
+          arduino-cli compile --fqbn esp32:esp32:esp32cam MobilKamera

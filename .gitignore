@@ -1,0 +1,9 @@
+Secrets.h
+*.bin
+*.elf
+*.map
+build/
+.env
+.DS_Store
+firmware/app.js
+firmware/index.html
