@@ -2,7 +2,7 @@ name: Snap32 4.6 OTA
 on:
   push:
     branches: [preview/snap32-4.6]
-    paths: ['Snap32_465/**']
+    paths: ['Snap32_466/**']
 permissions:
   contents: read
 jobs:
@@ -15,11 +15,11 @@ jobs:
           url=https://espressif.github.io/arduino-esp32/package_esp32_index.json
           arduino-cli core update-index --additional-urls "$url"
           arduino-cli core install esp32:esp32@2.0.17 --additional-urls "$url"
-          arduino-cli compile --fqbn esp32:esp32:esp32cam --output-dir out Snap32_465
-          test $(stat -c %s out/Snap32_465.ino.bin) -le 1966080
-          sha256sum out/Snap32_465.ino.bin
+          arduino-cli compile --fqbn esp32:esp32:esp32cam --output-dir out Snap32_466
+          test $(stat -c %s out/Snap32_466.ino.bin) -le 1966080
+          sha256sum out/Snap32_466.ino.bin
       - uses: actions/upload-artifact@v4
         with:
-          name: Snap32-465-OTA
+          name: Snap32-466-OTA
           path: out/*.bin
           if-no-files-found: error
